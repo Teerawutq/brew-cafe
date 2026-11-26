@@ -1,0 +1,83 @@
+{
+  "viewports": [
+    {
+      "width": 320,
+      "overflow": false,
+      "cards": 12,
+      "images": true,
+      "unique": 12,
+      "font": true,
+      "wide": false
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "cards": 12,
+      "images": true,
+      "unique": 12,
+      "font": true,
+      "wide": false
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "cards": 12,
+      "images": true,
+      "unique": 12,
+      "font": true,
+      "wide": false
+    },
+    {
+      "width": 430,
+      "overflow": false,
+      "cards": 12,
+      "images": true,
+      "unique": 12,
+      "font": true,
+      "wide": false
+    },
+    {
+      "width": 650,
+      "overflow": false,
+      "cards": 12,
+      "images": true,
+      "unique": 12,
+      "font": true,
+      "wide": false
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "cards": 12,
+      "images": true,
+      "unique": 12,
+      "font": true,
+      "wide": false
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "cards": 12,
+      "images": true,
+      "unique": 12,
+      "font": true,
+      "wide": false
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "cards": 12,
+      "images": true,
+      "unique": 12,
+      "font": true,
+      "wide": false
+    }
+  ],
+  "search": true,
+  "categories": true,
+  "cartTotals": true,
+  "cartPersistence": true,
+  "checkout": true,
+  "mobileNav": true,
+  "pageErrors": []
+}
